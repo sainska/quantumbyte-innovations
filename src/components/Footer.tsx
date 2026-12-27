@@ -1,5 +1,6 @@
 import { Github, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
+import BrandLogo from "./BrandLogo";
 
 const githubUrl = "https://github.com/sainska/quantumbyte-innovations";
 
@@ -24,13 +25,8 @@ const Footer = () => (
     <div className="container mx-auto px-6">
       <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
         <div className="lg:col-span-2">
-          <Link to="/" className="flex items-center gap-3 mb-6">
-            <div className="w-10 h-10 rounded-lg quantum-gradient flex items-center justify-center">
-              <span className="font-display font-bold text-primary-foreground text-lg">Q</span>
-            </div>
-            <span className="font-display font-bold text-foreground text-lg">
-              QuantumByte <span className="font-light text-muted-foreground">Innovations</span>
-            </span>
+          <Link to="/" aria-label="QuantumByte Innovations home" className="flex items-center gap-3 mb-6 group">
+            <BrandLogo />
           </Link>
           <p className="text-muted-foreground mb-6 max-w-sm leading-relaxed">
             Building software solutions that empower businesses to innovate and scale.

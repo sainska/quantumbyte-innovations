@@ -4,6 +4,7 @@ import { Menu, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { ThemeToggle } from "./ThemeToggle";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import BrandLogo from "./BrandLogo";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -36,18 +37,8 @@ const Navbar = () => {
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-3 group">
-          <div className="relative w-10 h-10 rounded-lg quantum-gradient flex items-center justify-center shadow-lg group-hover:shadow-primary/40 transition-shadow duration-300">
-            <span className="font-display font-bold text-primary-foreground text-lg">Q</span>
-          </div>
-          <div className="hidden sm:block">
-            <span className="font-display font-bold text-foreground text-lg tracking-tight">
-              QuantumByte
-            </span>
-            <span className="font-display font-light text-muted-foreground text-lg tracking-tight ml-1">
-              Innovations
-            </span>
-          </div>
+        <Link to="/" aria-label="QuantumByte Innovations home" className="flex items-center gap-3 group">
+          <BrandLogo textClassName="hidden sm:block" />
         </Link>
 
         {/* Desktop Navigation */}
