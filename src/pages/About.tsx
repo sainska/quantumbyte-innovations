@@ -36,7 +36,7 @@ const team = [
   {
     name: "Marcus Rodriguez",
     role: "CTO",
-    bio: "Former Google engineer with expertise in AI/ML and cloud architecture.",
+    bio: "Experienced engineer focused on cloud architecture and reliable software delivery.",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face"
   },
   {
@@ -57,7 +57,7 @@ const milestones = [
   { year: "2018", title: "Founded", description: "QuantumByte Innovations was born in San Francisco" },
   { year: "2019", title: "First Enterprise Client", description: "Landed our first Fortune 500 partnership" },
   { year: "2020", title: "Global Expansion", description: "Opened offices in London and Singapore" },
-  { year: "2022", title: "AI Division Launch", description: "Established dedicated AI/ML practice" },
+  { year: "2022", title: "Data Practice Launch", description: "Expanded our data analytics and business intelligence services" },
   { year: "2024", title: "500+ Projects", description: "Delivered over 500 successful projects worldwide" },
 ];
 

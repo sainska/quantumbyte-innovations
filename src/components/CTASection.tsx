@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, MessageSquare } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const CTASection = () => {
   return (
@@ -23,13 +24,17 @@ const CTASection = () => {
           
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button variant="hero" size="xl" className="group">
-              <MessageSquare className="w-5 h-5" />
-              Schedule a Call
-              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            <Button asChild variant="hero" size="xl" className="group">
+              <a href="tel:+254759587277">
+                <MessageSquare className="w-5 h-5" />
+                Call Us
+                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </a>
             </Button>
-            <Button variant="heroOutline" size="xl">
-              View Our Process
+            <Button asChild variant="heroOutline" size="xl">
+              <Link to="/about">
+                View Our Process
+              </Link>
             </Button>
           </div>
           

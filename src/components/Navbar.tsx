@@ -78,13 +78,11 @@ const Navbar = () => {
           <LanguageSwitcher />
           <ThemeToggle />
           <div className="w-px h-6 bg-border/50 mx-2" />
-          <Link to="/contact">
-            <Button variant="ghost" size="sm">
-              Contact
-            </Button>
-          </Link>
-          <Button variant="default" size="sm">
-            Get Started
+          <Button asChild variant="ghost" size="sm">
+            <Link to="/contact">Contact</Link>
+          </Button>
+          <Button asChild variant="default" size="sm">
+            <Link to="/contact">Get Started</Link>
           </Button>
         </div>
 
@@ -95,6 +93,8 @@ const Navbar = () => {
           <button
             className="p-2 text-foreground"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={isMobileMenuOpen}
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -127,13 +127,15 @@ const Navbar = () => {
               )
             ))}
             <div className="flex flex-col gap-3 pt-4 border-t border-border/50">
-              <Link to="/contact" onClick={() => setIsMobileMenuOpen(false)}>
-                <Button variant="outline" className="w-full">
+              <Button asChild variant="outline" className="w-full">
+                <Link to="/contact" onClick={() => setIsMobileMenuOpen(false)}>
                   Contact
-                </Button>
-              </Link>
-              <Button variant="default" className="w-full">
-                Get Started
+                </Link>
+              </Button>
+              <Button asChild variant="default" className="w-full">
+                <Link to="/contact" onClick={() => setIsMobileMenuOpen(false)}>
+                  Get Started
+                </Link>
               </Button>
             </div>
           </div>

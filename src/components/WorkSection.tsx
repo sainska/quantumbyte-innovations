@@ -4,7 +4,7 @@ const projects = [
   {
     title: "FinanceFlow Platform",
     category: "Fintech",
-    description: "A comprehensive digital banking solution serving 500K+ users with real-time transactions and AI-powered insights.",
+    description: "A comprehensive digital banking solution serving 500K+ users with real-time transactions and clear financial insights.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
     tags: ["React", "Node.js", "AWS"],
     color: "from-blue-500/20 to-cyan-500/20",
@@ -42,7 +42,9 @@ const WorkSection = () => {
             </h2>
           </div>
           <a
-            href="#"
+            href="https://github.com/sainska/quantumbyte-innovations"
+            target="_blank"
+            rel="noreferrer"
             className="group inline-flex items-center gap-2 text-primary font-medium hover:gap-3 transition-all"
           >
             View All Projects

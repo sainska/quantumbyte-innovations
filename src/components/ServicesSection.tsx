@@ -1,4 +1,4 @@
-import { Code2, Smartphone, Cloud, Brain, Shield, Zap } from "lucide-react";
+import { Code2, Smartphone, Cloud, ChartNoAxesCombined, Shield, Zap } from "lucide-react";
 
 const services = [
   {
@@ -20,10 +20,10 @@ const services = [
     features: ["AWS & Azure", "DevOps", "Microservices"],
   },
   {
-    icon: Brain,
-    title: "AI & Machine Learning",
-    description: "Intelligent solutions powered by cutting-edge AI to automate processes and unlock data-driven insights.",
-    features: ["Predictive analytics", "NLP", "Computer vision"],
+    icon: ChartNoAxesCombined,
+    title: "Data & Analytics",
+    description: "Turn business data into clear, actionable insights with reliable reporting and analytics solutions.",
+    features: ["Data visualization", "Business intelligence", "Reporting"],
   },
   {
     icon: Shield,

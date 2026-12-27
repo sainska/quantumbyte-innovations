@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Play } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const HeroSection = () => {
   return (
@@ -38,13 +39,17 @@ const HeroSection = () => {
           
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-slide-up" style={{ animationDelay: "0.2s" }}>
-            <Button variant="hero" className="group">
-              Start Your Project
-              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            <Button asChild variant="hero" className="group">
+              <Link to="/contact">
+                Start Your Project
+                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </Link>
             </Button>
-            <Button variant="heroOutline" className="group">
-              <Play className="w-5 h-5 group-hover:scale-110 transition-transform" />
-              Watch Demo
+            <Button asChild variant="heroOutline" className="group">
+              <a href="#work">
+                <Play className="w-5 h-5 group-hover:scale-110 transition-transform" />
+                View Our Work
+              </a>
             </Button>
           </div>
           
